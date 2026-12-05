@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="assets/hero-banner.jpg" alt="A glossy miniature home and two handsets linked by green nodes, in a late-2000s mobile UI style" width="100%">
+  <img src="assets/hero-banner.jpg" alt="A cozy night-city hero: two 2027 handsets with holographic panels, a warm-lit miniature home, and rain on a glossy floor" width="100%">
 </p>
 
 <h1 align="center">Household OS on Grok Bot</h1>
 
 <p align="center">
-  <strong>Nine single-job agents keep one home running.<br>You approve every payment and purchase.</strong>
+  <strong>Nine single-job agents keep one home running — utility bills, the network, and everyday essentials.<br>You approve every payment and purchase.</strong>
 </p>
 
 <p align="center">
-  <a href="https://grok.com"><img alt="Built with Grok Bot" src="https://img.shields.io/badge/Built%20with-Grok%20Bot-2FB8AC?style=for-the-badge"></a>
+  <a href="https://grok.com"><img alt="Built with Grok Bot" src="https://img.shields.io/badge/Built%20with-Grok%20Bot-169BA8?style=for-the-badge"></a>
   <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-8CD42C?style=for-the-badge"></a>
-  <img alt="Templates: anonymized" src="https://img.shields.io/badge/Templates-anonymized-555555?style=for-the-badge">
+  <img alt="Templates: anonymized" src="https://img.shields.io/badge/Templates-anonymized-3A5560?style=for-the-badge">
 </p>
 
 Templates for a personal multi-agent setup on [Grok Bot](https://grok.com): nine single-job bots that keep one home running, a shared rulebook, scheduled routines, and a hard rule that the owner approves every payment, purchase, send, and booking.
@@ -38,7 +38,7 @@ This setup treats Grok Bot as a household operating system instead. Specialists 
 ## The fleet
 
 <p align="center">
-  <img src="assets/agent-fleet.jpg" alt="A central green tile linked to nine smaller tiles, one per specialist" width="85%">
+  <img src="assets/agent-fleet.jpg" alt="A central lime coordinator tile linked to nine specialist tiles, with rain-light and a soft city glow" width="85%">
 </p>
 
 One chief of staff, eight specialists, each named only by role:
@@ -77,8 +77,8 @@ flowchart TD
     Designer[Bot designer<br/>friction audit and new bots]:::weekly -. reviews .-> Coord
 
     classDef owner fill:#8CD42C,stroke:#5E9A14,color:#10320A;
-    classDef hub fill:#2FB8AC,stroke:#1B8076,color:#ffffff;
-    classDef weekly fill:#EAF7F3,stroke:#2FB8AC,color:#1B4F49;
+    classDef hub fill:#169BA8,stroke:#0E5F68,color:#ffffff;
+    classDef weekly fill:#E8F4F2,stroke:#C9843A,color:#1B4F49;
 ```
 
 ## How they coordinate
@@ -93,7 +93,7 @@ flowchart TD
 ## Keeping one home running
 
 <p align="center">
-  <img src="assets/home-upkeep.jpg" alt="Three glossy tiles: a utility bill, a home router, and drinking water with household essentials" width="85%">
+  <img src="assets/home-upkeep.jpg" alt="Three glossy tiles — a utility bill, a home router, and drinking water with household essentials — in a cozy rain-lit room" width="85%">
 </p>
 
 The everyday test is keeping a single home running.
