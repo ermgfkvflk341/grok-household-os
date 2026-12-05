@@ -10,8 +10,13 @@
 
 <p align="center">
   <a href="https://grok.com"><img alt="Built with Grok Bot" src="https://img.shields.io/badge/Built%20with-Grok%20Bot-169BA8?style=for-the-badge"></a>
+  <a href="https://x.ai/bot/63W78w5wzclZiiEDk8zy3"><img alt="Live template: Shoppy" src="https://img.shields.io/badge/Live%20template-Shoppy-C9843A?style=for-the-badge"></a>
   <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-8CD42C?style=for-the-badge"></a>
   <img alt="Templates: anonymized" src="https://img.shields.io/badge/Templates-anonymized-3A5560?style=for-the-badge">
+</p>
+
+<p align="center">
+  <strong>Try it live:</strong> <a href="https://x.ai/bot/63W78w5wzclZiiEDk8zy3">Import the Shoppy household-buyer bot</a> into your own Grok Bot.
 </p>
 
 Templates for a personal multi-agent setup on [Grok Bot](https://grok.com): nine single-job bots that keep one home running, a shared rulebook, scheduled routines, and a hard rule that the owner approves every payment, purchase, send, and booking.
@@ -137,6 +142,8 @@ LICENSE     MIT
 3. Add [`skills/coordination.md`](skills/coordination.md) and decide which bot holds the shared work list.
 4. Copy the routines you want from [`routines/`](routines/) and set your own schedule.
 5. Keep the approval rule: every payment, purchase, send, and booking stays a draft until you execute it.
+
+- **One-click template:** The household purchaser is available as a live Grok Bot template ([Shoppy](https://x.ai/bot/63W78w5wzclZiiEDk8zy3)), with [`bots/household-purchaser.md`](bots/household-purchaser.md) as its written spec.
 
 These are starting templates. Adapt them to a real fleet. Do not copy a live system's memory, transcripts, credentials, or personal facts into a public repository.
 
